@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "inventario",
+  "version": "${version}",
+  "name": "Inventario",
+  "description": "Comando /inventario per vedere l'inventario di un giocatore (solo operatori).",
+  "authors": ["Tu"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["it.example.inventario.InventarioMod"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": ">=26.3-",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
